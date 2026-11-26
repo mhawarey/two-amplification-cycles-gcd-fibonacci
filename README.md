@@ -4,6 +4,7 @@ This repository holds the reproduction code and data for the paper
 
 > Hawarey, M. (2026). Cycles with Exactly Two Amplifications in GCD-Augmented Fibonacci Recurrences. *AIR Journal of Mathematics and Computational Sciences*, Vol. 2026, AIRMCS20261088.
 > https://doi.org/10.65737/AIRMCS20261088
+>
 > Hawarey, M. (2026). Reproduction Code and Data for “Cycles with Exactly Two Amplifications in GCD-Augmented Fibonacci Recurrences” (Version 1.1.1) [Computer software]. Zenodo.
 > https://doi.org/10.5281/zenodo.24224828
 
